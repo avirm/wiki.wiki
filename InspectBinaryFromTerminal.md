@@ -1,0 +1,1 @@
+xxd -s 0 -l 500 fichier.bin

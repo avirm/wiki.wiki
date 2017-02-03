@@ -1,0 +1,27 @@
+ - __Pedestal run:__
+    - CPU:
+        - TriggerEq = 0x3
+        - Threshold = 100
+    - godaq:
+        - No events = 5k
+        - Add option -c "pedestal run"
+
+ - __LYSO Calibration run:__
+    - CPU: 
+        - TriggerEq = 0x0
+        - Threshold = 800
+        - LowHighThreshold = 0x01B10020
+    - godaq: 
+        - Perform ped and tdo subtraction (with -ped and -tdo options)
+        - No events = 200k
+        - Add option -c "LYSO calibration run"
+
+ - __Na22 calibration run:__
+    - CPU:
+        - TriggerEq = 0x0
+        - Threshold = 800
+        - LowHighThreshold = 0x015E0020
+    - godaq:
+        - Perform ped and tdo subtraction (with -ped and -tdo options)
+        - No events = 200k
+        - Add option -c "Na22 calibration run" to godaq (and any other relevant comment regarding e.g. the position of the source)
