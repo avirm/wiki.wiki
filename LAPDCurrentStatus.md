@@ -1,5 +1,3 @@
-toto
-
 HV cables replacement:
 
  - Cable for HV channel 5 has been replaced by a cable with the number 69 (the cable with 5 has been damaged and thus needed to be replaced)
