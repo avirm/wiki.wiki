@@ -19,7 +19,7 @@ __This page contains various documents about the DPGA and related stuff__
  - __General documents__
     
     - __Review__ 
-        - :point_right: [__2016 **Nuclear physics in particle therapy**__ (Durant & Paganetti)](https://gitlab.in2p3.fr/avirm/Wiki/blob/master/Durant.pdf)
+        - :point_right: [__2016 **Nuclear physics in particle therapy**__ (Durant & Paganetti)](https://github.com/avirm/wiki/blob/master/Durant.pdf)
         - [2016 Nuclear physics and particle therapy (Battistoni,Mattei & Muraro)](http://www.tandfonline.com/doi/pdf/10.1080/23746149.2016.1237310?needAccess=true)
         - [2016 Protonthérapie (Noël & Antoni)](https://gitlab.in2p3.fr/avirm/Wiki/blob/master/2016Protontherapie.pdf)
         - [2016 Indications et résultats de la protonthérapie dans le traitement des cancers](/uploads/1d5f5d0d5c15c602da4e9a296f761361/2016_Indications_et_résultats_de_la_protonthérapie_dans_le_traitement_des_cancers.pdf)
