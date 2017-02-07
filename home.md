@@ -1,25 +1,7 @@
 __This page contains various informations about the LAPD detector and hadrontherapy.__
 
  - [:bulb: __Documentation__  ](Documentation)  
-    - [__Instrumentation part__ ](Documentation) 
-      - Various documents about the DPGA and related detectors  
-      - General document about Hadrontherapy (Physic, medic, biology,chemistry...)  
-      - Talks   
-      - Thesis   
-      - Internship   
-    - [__Microdosimetric part (Mitochondria)__](Documentation_Microdosimetric)
-      - Various documents about the  and related detectors  
-      - General document about Hadrontherapy (Physic, medic, biology,chemistry...)  
-      - Talks   
-      - Thesis   
-      - Internship  
-    - [__Simulation part__](Documentation_Simulation)
-      - Development code
-      - General document about Monte Carlo simulation
-      - Tips
-      - [...]
-    - [__Books and lessons part__](Documentation_Books_and_lesson)
- 
+
  - [__Demenagement DPGA__](LAPDMoveToCAL)
    - Somes Ideas about task and each person role
 
