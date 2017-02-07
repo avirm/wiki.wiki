@@ -1,6 +1,6 @@
 __This page contains various informations about the LAPD detector and hadrontherapy.__
 
- - [https://gitlab.in2p3.fr/avirm/Wiki/wikis/Documentation](Documentation)  
+ - [Documentation](https://gitlab.in2p3.fr/avirm/Wiki/wikis/Documentation)  
 
  - [__Demenagement DPGA__](LAPDMoveToCAL)
    - Somes Ideas about task and each person role
