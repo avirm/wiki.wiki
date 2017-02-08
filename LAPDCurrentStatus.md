@@ -1,6 +1,6 @@
 Quartets:
 
- - Quartet 200->203 seems to be drifting down
+ - Quartet 200->203 (HV(4,10)) seems to be drifting down
 
 HV cables replacement:
 
