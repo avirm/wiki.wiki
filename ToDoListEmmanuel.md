@@ -1,12 +1,14 @@
 - Pour Nice:
 
+    - Pilotage HV sur laptop
+
+    - Injecter sinusoide sur une des voies sans data pour voir si mon soft DAQ march
+
     - Faire backup donnees sur disque dur
 
     - tourner DAQ en deconnectant le PC du web 
 
     - Maybe do not apply the isWritable criterion and thus the threshold on the CPU side to the clustersWoData pulses.
-
-    - Injecter sinusoide sur une des voies sans data pour voir si mon soft DAQ march
 
     - Ajouter dans monitoring plot avec RF a la Arnaud
 
