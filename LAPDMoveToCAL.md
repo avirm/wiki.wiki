@@ -6,4 +6,4 @@
 
    o Date de fin d'activite sur DPGA au LPC pour demontage et empaquetage: 2 semaines avant demenagement
 
-   o Liste des choses a emporter: cibles, 2 disques boot CPU, disques durs data, dosimetres, spares (de quoi ?), plusieurs cables ethernet, switch
+   o Liste des choses a emporter: cibles, 2 disques boot CPU, disques durs data, dosimetres, spares (de quoi ?), plusieurs cables ethernet (dont cable croise), switch, laptop banc test
