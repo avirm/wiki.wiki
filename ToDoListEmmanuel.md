@@ -56,8 +56,6 @@
 
         - change font (check on windows)
 
-        - godoc issue -> move to github ?
-
     - other studies:
 
         - comment connaitre temps total dont fraction passee a attendre quelque chose du socket
