@@ -10,8 +10,6 @@
 
     - plot reference
 
-    - tagger softs
-
 - Etudes/modifications a faire :
 
     - developper formalisme temps mort non-extensible au cas d'un melange
