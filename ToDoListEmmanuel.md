@@ -12,7 +12,7 @@
 
 - Etudes/modifications a faire :
 
-    - developper formalisme temps mort non-extensible au cas d'un melange
+    - seuil d'activite avec OTH
 
     - faire CTR a l'oscillo avec blocs GANIL
 
