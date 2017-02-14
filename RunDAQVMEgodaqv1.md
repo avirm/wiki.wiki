@@ -8,7 +8,7 @@ This page describes how to run the DPGA DAQ software. It corresponds to version 
     cd Acquisition/hv
     ./script_ht_on_12-lignes (leds sur cartes HT doivent devenir rouge)
 
-**Method 2 (make sure HV laptop is connect to ethernet switch and V1718):**
+**Method 2 (make sure HV laptop is connected to ethernet switch and V1718):**
 
   ***On HV laptop***
 
@@ -27,6 +27,13 @@ This page describes how to run the DPGA DAQ software. It corresponds to version 
   The HV orders are provided via this xml file:
 
     /home/daq/Project/FirmwareTests/Dcs/ConfigDcs/HvOrder.xml
+
+**Method 3 (make sure HV laptop is connected to ethernet switch and V1718):**
+
+    ssh daq2@192.168.100.9  (HV laptop)
+    cd hv
+    ./script_ht_on_12-lignes (leds sur cartes HT doivent devenir rouge)
+
 
 **For production**
 --------------------
@@ -225,7 +232,6 @@ Then wait that all leds on CPU card shining, then switch off everything.
 
 # No max poll
 +NoMaxPoll 4
-
 
 
 
