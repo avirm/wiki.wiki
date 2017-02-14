@@ -74,6 +74,17 @@ godaq -test -ref "" -ampdistr -ped  ~/godaq/v2.4/calib/pedestals.csv -tdo ~/goda
 godaq -ref -ped ~/godaq/v2.4/calib/pedestals.csv -tdo ~/godaq/v2.4/calib/timeDepOffsets.csv 
 
 
+**Running DAQ on test bench laptop**
+------------------------------------
+
+Instructions are the same as above. 
+
+Test bench laptop config should be:
+  - ip = 192.168.100.10 (if not set, do ifconfig enp0s31f6 192.168.100.10 under a root session)
+
+If you want to restore default laptop config, ip should be set to 134.158.126.36 on enp0s31f6
+
+
 **Turn off DPGA**
 -----------------
     
