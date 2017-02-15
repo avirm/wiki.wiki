@@ -1,13 +1,5 @@
 - Pour Nice:
 
-    - Pilotage HV sur laptop
-
-    - Tourner DAQ sur laptop
-
-    - Injecter sinusoide sur une des voies sans data pour voir si mon soft DAQ marche (maybe do not apply the isWritable criterion and thus the threshold on the CPU side to the clustersWoData pulses)
-
-    - Faire backup donnees sur disque dur
-
     - Ajouter dans monitoring plot avec RF a la Arnaud
 
     - plot reference
