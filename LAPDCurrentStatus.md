@@ -15,6 +15,7 @@ IP addresses:
 
  - CPU Card: 192.168.100.11 (eth1). In order to configure it, issue: ifconfig eth1 192.168.100.11
  - DAQ PC (clravirmpc06): 192.168.100.10 (eth1)
+ - DAQ laptop: 192.168.100.10
  - Laptop HV: 192.168.100.9
 
 Current firmwares :
