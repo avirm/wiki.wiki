@@ -74,7 +74,7 @@ godaq -test -ref "" -ampdistr -ped  ~/godaq/v2.4/calib/pedestals.csv -tdo ~/goda
 godaq -ref -ped ~/godaq/v2.4/calib/pedestals.csv -tdo ~/godaq/v2.4/calib/timeDepOffsets.csv 
 
 
-**Running DAQ on test bench laptop**
+**Running DAQ on DAQ laptop**
 ------------------------------------
 
 Instructions are the same as above. 
