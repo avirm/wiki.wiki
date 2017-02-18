@@ -1,10 +1,12 @@
 - Pour Nice:
 
-    - Ajouter dans monitoring plot avec RF a la Arnaud
-
     - plot reference
 
 - Etudes/modifications a faire :
+
+    - modele de fit du fond LYSO 200 keV + 300 keV + fond beta-
+
+    - Ajouter dans monitoring plot avec RF a la Arnaud
 
     - seuil d'activite avec OTH
 
