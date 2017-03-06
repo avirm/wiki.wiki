@@ -9,6 +9,8 @@
 
     - seuil d'activite avec OTH
     
+    - Average trig.rate vs coinc window
+
     - Stocker duree run dans TTree
 
     - Ajouter duree du run dans texte sur plot
