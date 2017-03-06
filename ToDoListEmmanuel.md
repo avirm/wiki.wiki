@@ -2,10 +2,17 @@
 
     - plot reference
 
+
 - Physique : plots et etudes
+
+    - Plots stabilite (pedestal + calib energy)
 
     - seuil d'activite avec OTH
     
+    - Stocker duree run dans TTree
+
+    - Ajouter duree du run dans texte sur plot
+
     - look at CRT per pair of line
 
     - Analyse pulse signal vs bruit de fond
