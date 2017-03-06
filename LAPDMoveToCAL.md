@@ -21,3 +21,7 @@ A emporter :
    o laptop + PC
 
    o Table + chaises
+
+   o Generateur pour contact sec
+
+   o Connectique pour signal RF
