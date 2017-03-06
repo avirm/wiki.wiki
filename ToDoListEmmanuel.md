@@ -2,31 +2,27 @@
 
     - plot reference
 
-- Etudes/modifications a faire :
-
-    - modele de fit du fond LYSO 200 keV + 300 keV + fond beta-
-
-    - Ajouter dans monitoring plot avec RF a la Arnaud
+- Physique : plots et etudes
 
     - seuil d'activite avec OTH
-
-    - faire CTR a l'oscillo avec blocs GANIL
-
-    - implement time over threshold and make correlation with amplitude/charge and with DOI (depth of interaction)
+    
+    - look at CRT per pair of line
 
     - Analyse pulse signal vs bruit de fond
 
-    - Faire analyse bruit sur front de monte
+    - implement time over threshold and make correlation with amplitude/charge and with DOI (depth of interaction)
 
-    - tester resolution PMT avec banc test Magali avec diode
+    - Faire analyse bruit sur front de monte
 
     - compare leading edge of pulses (after having normalized to the same amplitude) to have an idea on how statistical fluctuations on the leading edge can affect the time resolution
 
-    - check time resolution looking at pulse from LYSO+PMT at scope with source
-
-    - look at CRT per pair of line
+    - pedestals : median rather than average (to be less sensitive to outliers)
 
 - DAQ:
+
+    - Monitoring : 
+
+        - Ajouter dans monitoring plot avec RF a la Arnaud
 
     - developments:
      
@@ -44,11 +40,7 @@
 
         - dump HV value to csv file for each run
 
-        - pedestals : median rather than average (to be less sensitive to outliers)
-
         - histos piedestaux
-
-        - change font (check on windows)
 
     - other studies:
 
