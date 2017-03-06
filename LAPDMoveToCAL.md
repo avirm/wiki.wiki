@@ -1,11 +1,23 @@
-   o Date déménagement: entre mercredi 1 mars et vendredi 10 mars
+   o Date déménagement: 13 mars 2017
 
-   o Qui le fait: Christophe, Gerard, Daniel, Emmanuel et Arthur (+ eventuellement d'autres si besoin)
+   o Qui le fait: Christophe, Gerard, Hugues, Daniel, Emmanuel et Arthur
 
-   o Qui contacter a Nice: ?
+A emporter :
 
-   o Date de fin d'activite sur DPGA au LPC pour demontage et empaquetage: 2 semaines avant demenagement
+   o cibles (les numeroter)
 
-   o Liste des choses a emporter: cibles, 2 disques boot CPU, disques durs data, dosimetres, spares (de quoi ?), plusieurs cables ethernet (dont cable croise), switch, laptop banc test
+   o 2 disques boot CPU
 
-   o Autres choses a faire: numeroter cibles
+   o 2 disques durs data
+
+   o dosimetres
+
+   o spares quartets
+
+   o plusieurs cables ethernet (dont cable croise)
+
+   o switch
+
+   o laptop + PC
+
+   o Table + chaises
