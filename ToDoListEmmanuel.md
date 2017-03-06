@@ -9,6 +9,8 @@
 
     - seuil d'activite avec OTH
     
+    - Plot roofit : essayer de virer barre erreur data et de mettre barre erreur prediction
+
     - Average trig.rate vs coinc window
 
     - Stocker duree run dans TTree
