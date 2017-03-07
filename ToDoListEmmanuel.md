@@ -5,6 +5,8 @@
 
 - Physique : plots et etudes
 
+    - Faire meme travail de fit sur distrib Z MAR
+
     - Plots stabilite (pedestal + calib energy)
 
     - seuil d'activite avec OTH
