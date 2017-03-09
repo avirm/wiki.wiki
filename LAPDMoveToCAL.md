@@ -4,11 +4,7 @@
 
 A emporter :
 
-   o prises multiples
-
    o spare ASM
-
-   o Ralonge pour prise commandee par ethernet   
 
    o cibles (les numeroter)
 
@@ -18,16 +14,4 @@ A emporter :
 
    o dosimetres
 
-   o spares quartets
-
-   o plusieurs cables ethernet (dont cable croise)
-
-   o switch
-
-   o laptop + PC
-
    o Table + chaises
-
-   o Generateur pour contact sec
-
-   o Connectique pour signal RF
