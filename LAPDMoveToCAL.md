@@ -4,6 +4,8 @@
 
 A emporter :
 
+   o source
+
    o spare ASM
 
    o cibles (les numeroter)
