@@ -4,6 +4,8 @@
 
 A emporter :
 
+   o prises multiples
+
    o spare ASM
 
    o Ralonge pour prise commandee par ethernet   
