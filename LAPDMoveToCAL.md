@@ -4,10 +4,6 @@
 
 A emporter :
 
-   o source
-
-   o spare ASM
-
    o cibles (les numeroter)
 
    o 2 disques boot CPU
