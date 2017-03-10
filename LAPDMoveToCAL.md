@@ -4,8 +4,6 @@
 
 A emporter :
 
-   o cibles (les numeroter)
-
    o dosimetres
 
    o Table + chaises
