@@ -6,10 +6,6 @@ A emporter :
 
    o cibles (les numeroter)
 
-   o 2 disques boot CPU
-
-   o 2 disques durs data
-
    o dosimetres
 
    o Table + chaises
