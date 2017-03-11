@@ -2,9 +2,6 @@ __This page contains various informations about the LAPD detector and hadronther
 
  - [__Documentation__](https://gitlab.in2p3.fr/avirm/Wiki/wikis/Documentation)  
 
- - [__Demenagement DPGA__](LAPDMoveToCAL)
-   - Somes Ideas about task and each person role
-
  - [__LAPD operation__](LAPDoperation)
     - [LAPD  run types and definitions](LAPDRunTypesDefs)
     - [LAPD runs](https://docs.google.com/document/d/1S3De120xhAEQJ3eU92ZR7P32YpoO9UVaiaxB2HkbIHs/edit?usp=sharing)
