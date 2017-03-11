@@ -6,6 +6,3 @@ A emporter :
 
    o dosimetres
 
-   o Chaises
-
-   o paniers HT, ASM, BT
