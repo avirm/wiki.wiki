@@ -23,7 +23,15 @@ Current firmwares :
  - Thor :  2003a (version Blonde_12boards.2.??.sof) en dur
  - ASMs: 140007
 
-Interventions :
+Interventions : 
+
+  - 2 fev 2017 (first run to have this change applied is run21):
+
+      - The two quartets that were changed on jan 31 (220->223 and 224->227) have new HV : 1000 V for both of them (rather than 1050 V previously)
+
+  - 31 janvier 2017 (first run to have this change applied is run16) :
+
+      - replacement of two quartets that had chronic problems : 220->223 and 224->227
 
   - mi-janvier 2017 (first run to have this change applied should be run2 or maybe run1, not sure) : 
 
@@ -31,10 +39,4 @@ Interventions :
 
       - HV for channels 200->203 (HV15(4,10)) has been raised from 1099 to 1150
 
-  - 31 janvier 2017 (first run to have this change applied is run16) :
 
-      - replacement of two quartets that had chronic problems : 220->223 and 224->227
-
- - 2 fev 2017 (first run to have this change applied is run21):
-
-      - The two quartets that were changed on jan 31 (220->223 and 224->227) have new HV : 1000 V for both of them (rather than 1050 V previously)
