@@ -1,8 +1,3 @@
-- Pour Nice:
-
-    - plot reference
-
-
 - Physique : plots et etudes
 
     - Faire meme travail de fit sur distrib Z MAR
