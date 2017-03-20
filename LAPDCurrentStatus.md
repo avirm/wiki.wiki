@@ -17,6 +17,7 @@ IP addresses:
  - DAQ PC (clravirmpc06): 192.168.100.10 (eth1)
  - DAQ laptop: 192.168.100.10
  - Laptop HV: 192.168.100.9
+ - Multiprise ethernet: 192.168.1.20 (pour se connecter dessus, taper sur le laptop DAQ ifconfig enp0s31f6 192.168.1.10). Ensuite, mettre ubnt comme login et mot de passe.
 
 Current firmwares :
 
