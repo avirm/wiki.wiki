@@ -1,5 +1,7 @@
 - Physique : plots et etudes
 
+    - MAA : prendre centre crystaux
+
     - Faire meme travail de fit sur distrib Z MAR
 
     - Plots stabilite (pedestal + calib energy)
