@@ -7,6 +7,7 @@ __This page contains various informations about the LAPD detector and hadronther
     - [LAPD runs](https://docs.google.com/document/d/1S3De120xhAEQJ3eU92ZR7P32YpoO9UVaiaxB2HkbIHs/edit?usp=sharing)
     - [LAPD current status](LAPDCurrentStatus)
     - [Mapping of electronic and HV channels](https://gitlab.in2p3.fr/avirm/Docs/blob/master/Mapping/mapping.pdf)
+    - [Material for next data taking](MaterialForNextDataTaking)
 
  - [__LAPD misc. properties__](LAPDproperties) 
    - Things we learned about the LAPD while exploring it and its data 
