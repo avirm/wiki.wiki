@@ -1,3 +1,7 @@
 - Na22 (14 kBq) source
+
 - pince pour cibles
+
 - cibles (20 de 5*5 cm)
+
+- dosimetre
