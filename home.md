@@ -9,7 +9,7 @@ __This page contains various informations about the LAPD detector and hadronther
     - [Mapping of electronic and HV channels](https://gitlab.in2p3.fr/avirm/Docs/blob/master/Mapping/mapping.pdf)
 
  - [__LAPD misc. properties__](LAPDproperties) 
-  - Things we learned about the LAPD while exploring it and its data 
+   - Things we learned about the LAPD while exploring it and its data 
 
  - [__LAPD data analysis__](LAPDDataAnalysis) 
    - Cuts ideas for Pulses
