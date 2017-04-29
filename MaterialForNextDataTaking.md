@@ -11,3 +11,5 @@
 - cibles (20 de 5*5 cm)
 
 - dosimetre
+
+- Instructions daq a jour avec notamment prise eth
