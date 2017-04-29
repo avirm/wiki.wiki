@@ -1,3 +1,9 @@
+- Laptop daq
+
+- Spares caisse
+
+- Cahier manip
+
 - Na22 (14 kBq) source
 
 - pince pour cibles
