@@ -17,3 +17,10 @@
 - dosimetre
 
 - Instructions daq a jour avec notamment prise eth
+
+
+Personnes a qui donner cibles:
+
+ - Alain Falvard
+ - Dominique Pallin
+ - IMPT
