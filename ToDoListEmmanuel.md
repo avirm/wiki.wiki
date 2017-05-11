@@ -1,14 +1,6 @@
 - Physique : plots et etudes
 
-    - MAA : prendre centre crystaux
-
-    - Faire meme travail de fit sur distrib Z MAR
-
     - Plots stabilite (pedestal + calib energy)
-
-    - seuil d'activite avec OTH
-    
-    - Plot roofit : essayer de virer barre erreur data et de mettre barre erreur prediction
 
     - Average trig.rate vs coinc window
 
@@ -29,10 +21,6 @@
     - pedestals : median rather than average (to be less sensitive to outliers)
 
 - DAQ:
-
-    - Monitoring : 
-
-        - Ajouter dans monitoring plot avec RF a la Arnaud
 
     - developments:
      
