@@ -8,7 +8,7 @@
 
 - Cahier manip -> ok
 
-- Na22 (14 kBq) source
+- Na22 source + pince pour manipulation
 
 - pince pour cibles -> ok
 
