@@ -2,15 +2,15 @@
 
 - Disques dur backup data
 
-- Spares caisse
+- Spares caisse -> ok
 
-- caisse a outils
+- caisse a outils -> ok
 
 - Cahier manip -> ok
 
 - Na22 source + pince pour manipulation
 
-- Quelques briques de Pb
+- Quelques briques de Pb -> ok
 
 - pince pour cibles -> ok
 
@@ -20,7 +20,7 @@
 
 - Instructions daq a jour avec notamment prise eth -> ok
 
-- Les 2 trucs de francois
+- Les 2 trucs de francois -> ok
 
 Personnes a qui donner cibles:
 
