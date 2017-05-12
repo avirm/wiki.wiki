@@ -10,6 +10,8 @@
 
 - Na22 source + pince pour manipulation
 
+- Quelques briques de Pb
+
 - pince pour cibles -> ok
 
 - cibles (20 de 5*5 cm) -> ok
