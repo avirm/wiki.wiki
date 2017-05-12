@@ -18,9 +18,12 @@
 
 - Instructions daq a jour avec notamment prise eth -> ok
 
+- Les 2 trucs de francois
 
 Personnes a qui donner cibles:
 
+ - Julien
+ - Christophe
  - Alain Falvard
  - Dominique Pallin
  - IMPT
