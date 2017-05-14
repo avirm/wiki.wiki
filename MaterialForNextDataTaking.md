@@ -22,6 +22,8 @@
 
 - Les 2 trucs de francois -> ok
 
+Laser
+
 Personnes a qui donner cibles:
 
  - Julien
