@@ -1,6 +1,6 @@
 - Laptop daq -> ok
 
-- Disques dur backup data
+- Disques dur backup data -- ok
 
 - Spares caisse -> ok
 
@@ -8,7 +8,7 @@
 
 - Cahier manip -> ok
 
-- Na22 source + pince pour manipulation
+- Na22 source + pince pour manipulation -- ok
 
 - Quelques briques de Pb -> ok
 
