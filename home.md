@@ -2,7 +2,7 @@ __This page contains various informations about the LAPD detector and hadronther
 
  - [__Documentation__](https://gitlab.in2p3.fr/avirm/Wiki/wikis/Documentation)  
 
- - [__AVIRM room informations](AVIRMRoom)
+ - [__AVIRM room informations__](AVIRMRoom)
 
  - [__LAPD operation__](LAPDoperation)
     - [LAPD  run types and definitions](LAPDRunTypesDefs)
