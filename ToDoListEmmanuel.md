@@ -1,22 +1,10 @@
 - Physique : plots et etudes
 
-    - Plots stabilite (pedestal + calib energy)
-
-    - Average trig.rate vs coinc window
-
-    - Stocker duree run dans TTree
-
-    - Ajouter duree du run dans texte sur plot
-
     - look at CRT per pair of line
 
     - Analyse pulse signal vs bruit de fond
 
     - implement time over threshold and make correlation with amplitude/charge and with DOI (depth of interaction)
-
-    - Faire analyse bruit sur front de monte
-
-    - compare leading edge of pulses (after having normalized to the same amplitude) to have an idea on how statistical fluctuations on the leading edge can affect the time resolution
 
     - pedestals : median rather than average (to be less sensitive to outliers)
 
