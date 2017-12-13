@@ -25,6 +25,7 @@ __This page contains various informations about the LAPD detector and hadronther
     - [DPGA VME](DAQsoftware)
     - [DPGA xTCA](DAQsoftwareDPGATCA)
     - [Test bench](DAQsoftwareTB)
+    - [RCT test bench](RCTTestBench)
     - [Database](SQLDataBaseAtCCin2p3)
  - [__General computing informations__](Computing)
   - [useful git commands](Git-How-To) 
