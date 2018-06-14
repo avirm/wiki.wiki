@@ -20,7 +20,7 @@ __This page contains various informations about the LAPD detector and hadronther
   - No Quartet
   - No PMT card 
 
- - [Quartet LED tests](https://docs.google.com/spreadsheets/d/1_KLtKIB0xpzJJATnfRIVdOnxCvRN1-vHG7rKrn6OZQM/edit?ts=5b211f32#gid=1061693520) 
+ - [Quartet LED tests](https://docs.google.com/spreadsheets/d/1AQwSRYguCWvjwafgVeANtqdI_fu7XCzEBQ2vhwkoeqM/edit?ts=5b224199#gid=1810163107) 
 
  - __DAQ description:__ 
     - [SVN](http://svn.in2p3.fr/dpga)
