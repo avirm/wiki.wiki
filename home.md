@@ -28,11 +28,6 @@ __This page contains various informations about the LAPD detector and hadronther
     - [RCT test bench](RCTTestBench)
     - [Database](SQLDataBaseAtCCin2p3)
  - [__General computing informations__](Computing)
-  - [useful git commands](Git-How-To) 
-  - [ssh connection without password](SSHWithoutPassword)
-  - [useful commands for network debugging](UsefulNetworkCommands)
-  - [working with ld.so.conf](WorkingWithLdSoConf)
-  - [inspect binary file from terminal](InspectBinaryFromTerminal)
 
  - __Miscellaneous:__
     - [Lutetium decay](LutetiumDecay)
