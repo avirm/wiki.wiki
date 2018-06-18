@@ -17,8 +17,6 @@ __This page contains various informations about the LAPD detector and hadronther
  - [__LAPD data analysis__](LAPDDataAnalysis) 
    - Cuts ideas for Pulses
  - [__LAPD Spare__](LAPDSPARE) 
-  - No Quartet
-  - No PMT card 
 
  - [Quartet LED tests](https://docs.google.com/spreadsheets/d/1AQwSRYguCWvjwafgVeANtqdI_fu7XCzEBQ2vhwkoeqM/edit?ts=5b224199#gid=1810163107) 
 
