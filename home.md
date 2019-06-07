@@ -36,4 +36,5 @@ __This page contains various informations about the LAPD detector and hadronther
     - [Hamamatsu R1450 PMT](https://www.hamamatsu.com/jp/en/R1450.html)
     - [Hamamatsu PMT handbook](https://www.hamamatsu.com/resources/pdf/etd/PMT_handbook_v3aE.pdf)
     - [CAL beam](CALBeam)
+    - [IMPT electrical consumption](IMPTElectricalConsumption)
     - [LAPPD Review](https://arxiv.org/pdf/1603.01843v1.pdf)
